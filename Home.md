@@ -14,8 +14,8 @@ selector { property: value }
 
 The generation process involves 2 main parts:
 
-   1. [Rules](wiki/atomic-objects)
-   2. [Config](wiki/config-object)
+   1. [Rules](https://github.com/yahoo/atomic.css/wiki/Rules)
+   2. [Configuration](https://github.com/yahoo/atomic.css/wiki/Configuration)
 
 Click the wikis to know more about them.
 
