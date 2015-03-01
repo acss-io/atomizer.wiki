@@ -8,7 +8,7 @@ This wiki is intended for developers/contributors of the atomic.css tool reposit
 selector {  property: value  }
             ↑ declaration ↑
          ↑ declaration block ↑
-↑______________ ruleset _____↑
+↑__________ rule or ruleset _↑
 ```
 
 ## Atomic.css generation:
