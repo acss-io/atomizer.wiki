@@ -5,9 +5,10 @@ This wiki is intended for developers/contributors of the atomic.css tool reposit
 ## Quick CSS glossary:
 
 ```
-↓‾‾‾‾‾‾‾‾‾‾‾rule‾‾‾‾‾‾‾‾‾‾‾↓
-selector { property: value }
-         ↑__ declaration __↑
+selector {  property: value  }
+            ↑ declaration ↑
+         ↑ declaration block ↑
+↑______________ ruleset _____↑
 ```
 
 ## Atomic.css generation:
