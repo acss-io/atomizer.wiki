@@ -35,6 +35,12 @@ There is no `Grid` class anymore. Meaning you now need to remove the white-space
 
 Use `Ib-box` for your inline-block constructs.
 
+### `.Grid-U-*-*`
+
+With Atomic, authors are free to express widths the way they want. In other words, one can now use `W-1/2`, `W-6/12`, or `W-50%` in lieu of `Grid-U-1-2`. 
+
+**Note** that arbitrary values using `px`, `em`, or any other unit can be passed as suffix (i.e. `W-50px`).
+
 ### `.NestedHidden` and `.RevealNested`
 
 Atomic CSS provides **advanced** classes which allow us to abandon the following rules: 
@@ -112,4 +118,3 @@ The following rules do not exist in Atomic CSS as one can use `.Trsdu-3s`, `.Trs
 ### Borders 
 
 `Bd-0` in Stencil is `Bdw-0` in Atomic as we have extended the border rules to express `width` (`Bdw-`), `style` (`Bds-`), and `color` (`Bdc-`). 
-
