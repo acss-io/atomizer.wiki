@@ -17,10 +17,6 @@ Because of the styles in the new `base.css` we thought there was no need for thi
 }
 ```
 
-### `Bd-0` 
-
-`Bd-0` in Stencil is `Bdw-0` in Atomic as we have extended the border rules to express `width` (`Bdw-`), `style` (`Bds-`), and `color` (`Bdc-`). 
-
 ### `.Grid`
 
 There is no `Grid` class anymore. Meaning you now need to remove the white-space in the markup between nodes if you are planning to create inline-block constructs. To do so, you can either remove the white-space or use html comments between the nodes.
@@ -41,7 +37,8 @@ Use `Ib-box` for your inline-block constructs.
 
 ### `.NestedHidden` and `.RevealNested`
 
-Atomic CSS provides **advanced** classes which allow us to remove the following rules: 
+Atomic CSS provides **advanced** classes which allow us to abandon the following rules: 
+
 ```css
 :root .NestedHidden {
     opacity: 0;
@@ -53,5 +50,66 @@ Atomic CSS provides **advanced** classes which allow us to remove the following 
 }
 ```
 
-You can now create the same style above using classes like these:
+As we can now create the same styles above using classes like these:
+
+```html
+<ul class="selector">
+    <li class="Op-0 Op-1:f selector:h/Op-1">Item</li>
+</ul>
+```
+
+The list item is transparent (`Op-0`) but it will be opaque on `focus` (thanks to the `:f` modifier) and also when the list is hovered over because `selector:h/Op-1` creates the following rule in the style sheet:
+
+```css
+.selector .selector\:h\/Op-1 { opacity: 1; }
+```
+
+This is how you construct this kind of class to be used in the markup:
+
+`<selector>:<h>/<atomic class>`
+
+   * `<selector>` *must be* a class (it cannot be an `id` nor a `type`) and it must be applied to an ancestor of the node onto which the class is applied.
+   * `:` to indicate the following letter stands for a `pseudo-class` 
+   * `<h>` is the pseudo-class to be used as a trigger - in this case it will be `:hover`
+   * `/` acts as a descendant combinator. On its left we have a reference to an ancestor, on its right is shows the Atomic class to be applied
+   * `<atomic class>` is a atomic class of your choosing
+
+**Important note** `:<h>` is optional as this syntax can also be used to style elements *contextually*, for example:
+
+```html
+<div id="modal" class="D-n modalOpen/D-b"></div>
+```
+
+The above classes will create the following rules:
+
+```css
+.D-n {
+    display: none;
+}
+.modalOpen .D-b {
+    display: block;
+}
+```
+
+Which means the modal will be hidden unless it is in the context of `.modalOpen`.
+
+### `.SuperSlowTrans`, `.SlowTrans`, and `.FastTrans`
+
+The following rules do not exist in Atomic CSS as one can use `.Trsdu-3s`, `.Trsdu-.8s`, and `.Trsdu-.3s` with Atomizer. In other words, we use the prefix `Trsdu` for `transition-duration` and we use the suffix as value.
+ 
+```css
+.SuperSlowTrans {
+  transition-duration: 3s;
+}
+.SlowTrans {
+  transition-duration: .8s;
+}
+.FastTrans {
+    transition-duration: .3s;
+}
+```
+
+### Borders 
+
+`Bd-0` in Stencil is `Bdw-0` in Atomic as we have extended the border rules to express `width` (`Bdw-`), `style` (`Bds-`), and `color` (`Bdc-`). 
 
