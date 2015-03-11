@@ -199,5 +199,42 @@ Atomic CSS does not include these classes as Atomic syntax allows to do things l
 
 ### `.LineClamp`
 
-This helper class does not yet exist in Atomic CSS as we are working on doing some magic rather than using the almost 100 lines of CSS this styling requires in the style sheet.
+This helper class does not yet exist in Atomic CSS as [we are planning to do some magic there](https://github.com/yahoo/atomizer/issues/82) rather than using the almost 100 lines of CSS this styling requires in the style sheet.
 
+The suggested syntax for now is in the form of `LineClamp-372px`.
+The first digit in the suffix is the number of lines you want, followed by the height you need; that's the number of line * `font-size` * `line-height`. For example, if the `font-size`/`line-height` of the box you're styling with `LineClamp-*` is 16px/1.5 and you want to show 2 lines, the suffix to use should be `248px`:
+
+   * 2 as the first digit to get a 2 lines limit
+   * 48px which is the result of `16px * 1.5 * 2`
+
+### Other classes that did not make the cut
+
+   * `.App-*`,
+   * `.FancyBox`,
+   * `.Carousel`,
+   * `.AlertBadge`,
+   * `.MailBadge`,
+   * `.ALaFlickr`,
+   * `.Separator`,
+   * `.BottomBorderTag`,
+   * `.SimpleTabs`,
+   * `.MyTabs`,
+   * `.NavTabs`,
+   * `.NavPills`,
+   * `.FilterBar`,
+   * `.HeaderBar`,
+   * `.NavStackRibbon`,
+   * `.TabsArrowUp`,
+   * `.TabsArrowDown`,
+   * `. TabsArrowAbove`,
+   * `.MoreLinks`,
+   * `.MoreLinks-open`,
+   * `.Filmstrip`,
+   * `.BottomBorderTag`,
+   * `. CustomCheckbox`,
+   * `.DislikeCheckbox`,
+   * `.ActionSave`,
+   * `.ActionSelected`,
+   * `.ActionTooltip`,
+   * `.LookupBox`,
+   * etc.
