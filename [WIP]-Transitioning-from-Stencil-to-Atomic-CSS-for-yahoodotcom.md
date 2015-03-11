@@ -150,9 +150,9 @@ Atomic CSS does not include those helpers since they can easily be replaced with
    * Pb-150%
    * Pb-50%
 
-### `.RatioBox`
+### `.RatioBox` and `.Stretch`
 
-Atomic CSS does not have `.RatioBox` but it includes `StretchedBox` which contains the same styles.
+Atomic CSS does not offer a `.RatioBox` or `Stretch` class but it includes `StretchedBox` which contains the same styles.
 
 ### `.Lhh-*`
 
