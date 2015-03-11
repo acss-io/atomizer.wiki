@@ -122,3 +122,82 @@ Atomic CSS does RWD differently than Stencil. Please check the [grid demo page](
 ### Borders 
 
 `Bd-0` in Stencil is `Bdw-0` in Atomic as we have extended the border rules to express `width` (`Bdw-`), `style` (`Bds-`), and `color` (`Bdc-`). 
+
+### `.Divided`
+
+No equivalent in Atomic CSS. *Please open an issue if you think there is value to add this helper class into Atomic CSS*.
+
+### `.SeparatedUnits`
+
+No equivalent in Atomic CSS. *Please open an issue if you think there is value to add this helper class into Atomic CSS*.
+
+### `.SeparatedThumbs`
+
+No equivalent in Atomic CSS. *Please open an issue if you think there is value to add this helper class into Atomic CSS*.
+
+### `.Ratio-*`, `.SquareBox`, `.PortraitBox`, `.LandscapeBox`, and `.RatioWrap`
+
+Atomic CSS does not include those helpers since they can easily be replaced with `Pos-r H-0`. 
+
+### `.Ratio-*-*`, `.SquareBox`, `.PortraitBox`, and `.LandscapeBox`
+
+Atomic CSS does not include those helpers since they can easily be replaced with classes such as:
+
+   * Pb-75%
+   * Pb-56.25%
+   * Pb-52.25%
+   * Pb-100%
+   * Pb-150%
+   * Pb-50%
+
+### `.RatioBox`
+
+Atomic CSS does not have `.RatioBox` but it includes `StretchedBox` which contains the same styles.
+
+### `.Lhh-*`
+
+In Stencil, these classes are meant to style an element with the same `height` and `line-height`. There is no such classes in Atomic CSS, authors should use classes like `H-20px Lh-20px` to get the same result. 
+
+### `.BackgroundPic`
+
+No equivalent in Atomic CSS. *Please open an issue if you think there is value to add this helper class into Atomic CSS*.
+
+### `.BackgroundChange`, and `.BackgroundChange-w`
+
+The rules below can easily be emulated via Atomic classes, respectively `Bgc-f5f5f5:h` and `Bgc-fff:h`.
+ 
+```css
+.BackgroundChange:hover {
+  background-color: #f5f5f5;
+}
+.BackgroundChange-w:hover {
+  background-color: #fff;
+}
+```
+
+### `.ChildrenToBeFloats`, `.ChildrenToBeGrid`
+
+No equivalent in Atomic CSS. *Please open an issue if you think there is value to add this helper class into Atomic CSS*.
+
+### `.Rotate-90` and the like
+
+Atomic CSS does not include these classes as these styles can be achieved with a simple `Trfr-90deg` for example.
+
+### `.RibbonRed`, `.RibbonGrey`, `.RibbonStart`, `.RibbonEnd`, etc.
+
+Atomic CSS does not include these classes as it would require Design approval first.
+
+### `.MouseOver-TextDecoration`
+
+Atomic CSS does not include these classes as Atomic syntax allows to do things like `Td-u:h` which creates the following rule:
+
+```css
+.Td-u\:hover {
+    text-decoration: underline;
+}
+```
+
+### `.LineClamp`
+
+This helper class does not yet exist in Atomic CSS as we are working on doing some magic rather than using the almost 100 lines of CSS this styling requires in the style sheet.
+
