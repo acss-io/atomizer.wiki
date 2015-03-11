@@ -181,7 +181,7 @@ No equivalent in Atomic CSS. *Please open an issue if you think there is value t
 
 ### `.Rotate-90` and the like
 
-Atomic CSS does not include these classes as these styles can be achieved with a simple `Trfr-90deg` for example.
+Atomic CSS does not include these classes yet, but we are [working on including them](https://github.com/yahoo/atomizer/issues/83) in lieu of helpers.
 
 ### `.RibbonRed`, `.RibbonGrey`, `.RibbonStart`, `.RibbonEnd`, etc.
 
