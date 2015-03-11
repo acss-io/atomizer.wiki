@@ -115,6 +115,10 @@ The following rules do not exist in Atomic CSS as one can use `.Trsdu-3s`, `.Trs
 }
 ```
 
+### `.BreakPoint`
+
+Atomic CSS does RWD differently than Stencil. Please check the [grid demo page](http://acss.io/tutorials/grid.html) on acss.io 
+
 ### Borders 
 
 `Bd-0` in Stencil is `Bdw-0` in Atomic as we have extended the border rules to express `width` (`Bdw-`), `style` (`Bds-`), and `color` (`Bdc-`). 
