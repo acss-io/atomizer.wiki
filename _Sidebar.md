@@ -1,5 +1,5 @@
 **Overview**
 * [Home](/yahoo/atomic.css/wiki/Home)
-* [Rules](/yahoo/atomic.css/wiki/Rules)
-* [Configuration](/yahoo/atomic.css/wiki/Configuration)
-* [Class name syntax](/yahoo/atomic.css/wiki/Class-name-syntax)
+* [Class name reference](http://acss.io/reference/)
+* [Class name syntax](http://acss.io/guides/syntax.html)
+* [FAQ](http://acss.io/frequently-asked-questions.html)
