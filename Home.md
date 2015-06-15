@@ -22,7 +22,7 @@ The generation process involves 2 main parts:
 | `type` | Either `helper` or `pattern` | Yes | `undefined` |
 | `name` | Name of the rule/helper | Yes | `undefined` |
 | `matcher` | The portion of the CSS class that maps to the unique identification of the class | Yes | `undefined` |
-| `noParams | If the class doesn't require params, this should be set to true. Only useful to helpers. | No | `false` |
+| `noParams` | If the class doesn't require params, this should be set to true. Only useful to helpers. | No | `false` |
 | `style` | A CSS object where keys are CSS properties and values are CSS values. If a param is used you can retrieve it using `$` + `<index>`. | Yes | `undefined` |
 | `arguments` | An array of objects used to define predefined values for the class. Each index in the array maps to the arguments passed. For each object, keys are names given to the predefined values and values are the CSS values of the predefined value. See example below.  |  No | `undefined` |
 | `rules` | Additional CSS rules you want to add when this class is used. | No | `undefined |
