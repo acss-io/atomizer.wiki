@@ -1,6 +1,6 @@
 When publishing a new version of Atomizer, the website and other packages like `atomic-css-snippets` also need to be released together. Below are the steps to follow for a new release. This assumes all packages have been linted, built and tested.
 
-### Atomizer / Website
+### Atomizer
 
 ```bash
 cd packages/atomizer
@@ -16,8 +16,9 @@ From repository root, run:
 git checkout -b website-update
 npm run build
 git commit -am 'chore: update site with latest atomizer version'
-# create PR with changes, once merged, site will be updated
 ```
+
+Create PR with changes, once merged, site will be updated.
 
 ### atomic-css-snippets
 
@@ -31,6 +32,9 @@ npm update atomizer@latest
 
 # update snippets.json
 npm run build
-# Bump package.json version: npm version patch
-Follow the [steps](https://code.visualstudio.com/api/working-with-extensions/publishing-extension) from the VSCode docs
+
+# Bump package.json version
+npm version patch
 ```
+
+Follow the [steps](https://code.visualstudio.com/api/working-with-extensions/publishing-extension) from the VSCode docs to publish to the marketplace.
