@@ -1,1 +1,1 @@
-Use the navigation to the left to access our wiki pages.
+Use the navigation to the right to access our wiki pages.
