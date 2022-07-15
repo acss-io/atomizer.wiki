@@ -1,1 +1,1 @@
-Moved to contributing guide
+Use the navigation to the left to access our wiki pages.
