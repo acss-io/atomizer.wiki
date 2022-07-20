@@ -35,6 +35,14 @@ npm run build
 
 # Bump package.json version
 npm version patch
+
+# commit changes, push to origin
+
+# package the extension (use --yarn to work around a [bug](https://github.com/microsoft/vscode-vsce/issues/381))
+vsce package --yarn
+
+# publish the extension
+vsce publish --yarn
 ```
 
 Follow the [steps](https://code.visualstudio.com/api/working-with-extensions/publishing-extension) from the VSCode docs to publish to the marketplace.
