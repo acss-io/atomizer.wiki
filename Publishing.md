@@ -8,18 +8,6 @@ npm version <major|minor|patch>
 npm publish .
 ```
 
-### Website
-
-From repository root, run:
-
-```bash
-git checkout -b website-update
-npm run build
-git commit -am 'chore: update site with latest atomizer version'
-```
-
-Create PR with changes, once merged, site will be updated.
-
 ### atomic-css-snippets
 
 This VSCode extension needs the latest version of atomizer before publishing.
