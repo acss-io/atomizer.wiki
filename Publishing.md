@@ -1,6 +1,6 @@
 When publishing a new version of Atomizer, the website and other packages like `atomic-css-snippets` also need to be released together. Below are the steps to follow for a new release. This assumes all packages have been linted, built and tested.
 
-### Atomizer
+### `atomizer`
 
 ```bash
 cd packages/atomizer
@@ -8,7 +8,7 @@ npm version <major|minor|patch>
 npm publish .
 ```
 
-### atomic-css-snippets
+### `atomic-css-snippets`
 
 This VSCode extension needs the latest version of atomizer before publishing.
 
