@@ -24,6 +24,8 @@ npm run build
 # Bump package.json version
 npm version patch
 
+# update CHANGLOG.md
+
 # commit changes, push to origin
 
 # package the extension (use --yarn to work around a [bug](https://github.com/microsoft/vscode-vsce/issues/381))
