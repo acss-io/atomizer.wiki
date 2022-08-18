@@ -1,3 +1,5 @@
+**These are old docs and left for historical purposes.**
+
 An array of rules describing atomic.css. It is the reference to the config object.
 
 Atomic objects should only be written by atomic.css developers and not developers that consume it. Consumers should only pick which rules they want from this list in the config.
