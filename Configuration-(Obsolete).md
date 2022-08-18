@@ -1,3 +1,6 @@
+**These are old docs and left for historical purposes.**
+
+
 This is a JSON that tells what which rules it wants from atomic.css. It is used to to generate a custom build of atomic.css. This is the object that must be modified by different consumers based on their needs.
 
 ```js
